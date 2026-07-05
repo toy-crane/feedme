@@ -22,7 +22,7 @@ export function FeedmeFooter() {
           </a>
         </div>
         <a
-          href="https://toycrane.notion.site/Toy-Crane-e1083f83d3864669bf27290a8f033b00"
+          href="https://toycrane.xyz"
           target="_blank"
           rel="noopener noreferrer"
           className="text-xs"

@@ -41,17 +41,14 @@ describe("feedme-footer spec acceptance tests", () => {
     });
   });
 
-  // FEEDME-033: by toy-crane 링크가 노션 프로필로 연결
+  // FEEDME-033: by toy-crane 링크가 toycrane.xyz로 연결
   describe("FEEDME-033: by toy-crane 링크", () => {
-    it("footer에 'by toy-crane' 링크가 노션 프로필 페이지로 연결된다", () => {
+    it("footer에 'by toy-crane' 링크가 toycrane.xyz로 연결된다", () => {
       render(<ContentExtractor />);
 
       const link = screen.getByRole("link", { name: /by toy-crane/i });
       expect(link).toBeVisible();
-      expect(link).toHaveAttribute(
-        "href",
-        "https://toycrane.notion.site/Toy-Crane-e1083f83d3864669bf27290a8f033b00"
-      );
+      expect(link).toHaveAttribute("href", "https://toycrane.xyz");
     });
   });
 });
