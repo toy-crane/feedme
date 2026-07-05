@@ -250,10 +250,10 @@ features:
       - id: FEEDME-033
         given: "feedme 페이지에 접속한 상태"
         when: "페이지 하단을 확인한다"
-        then: "footer 영역에 'by toycrane' 링크가 노션 프로필 페이지로 연결된다"
+        then: "footer 영역에 'by toycrane' 링크가 toycrane.xyz로 연결된다"
         examples:
           - input: { page: "feedme" }
-            expect: { toycraneText: "by toy-crane", toycraneLinkHref: "https://toycrane.notion.site/Toy-Crane-e1083f83d3864669bf27290a8f033b00" }
+            expect: { toycraneText: "by toy-crane", toycraneLinkHref: "https://toycrane.xyz" }
     excludes:
       - "뉴스레터 구독 — MVP 범위 외"
 
